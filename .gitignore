@@ -1,0 +1,14 @@
+# secrets and local setup
+.env
+venv/
+__pycache__/
+*.pyc
+
+# data and generated files
+products_*.csv
+*_with_errors.csv
+*_error_log.csv
+cleaned_*.xlsx
+corrected_*.xlsx
+ai_rows_*.json
+step1_*.zip
